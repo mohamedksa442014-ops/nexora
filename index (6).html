@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NEXORA — خدمات الدعم البحثي والأكاديمي والتحليل الإحصائي والتحرير العلمي.">
+<title>NEXORA | Academic & Research</title>
+<style>
+:root{--navy:#10243e;--blue:#2563eb;--cyan:#38bdf8;--ink:#17263b;--muted:#64748b;--bg:#f5f8fc;--line:#e2e8f0;--white:#fff;--gold:#eabf68}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:1.5px;color:var(--navy);font-size:25px}
+.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--blue),#0ea5e9);display:grid;place-items:center;color:#fff;font-weight:900}
+nav{display:flex;align-items:center;gap:23px;color:#475569;font-size:14px}
+.actions{display:flex;align-items:center;gap:10px}.lang,.menu{border:1px solid var(--line);background:white;border-radius:10px;padding:9px 12px;cursor:pointer;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:12px 20px;background:var(--blue);color:#fff;font-weight:700;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);background:#1d4ed8}.btn.outline{background:white;color:var(--navy);border:1px solid var(--line)}
+.menu{display:none}
+.hero{padding:82px 0 70px;background:radial-gradient(circle at 15% 15%,#dbeafe 0,transparent 30%),linear-gradient(135deg,#f8fbff,#edf5ff)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}
+.eyebrow{display:inline-flex;padding:6px 12px;border-radius:99px;background:#dbeafe;color:#1d4ed8;font-size:13px;font-weight:700}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.2;color:var(--navy);margin:20px 0}
+h1 span{color:var(--blue)}.lead{font-size:18px;color:#52647a;max-width:650px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-card{background:linear-gradient(145deg,#10243e,#1e4775);color:#fff;border-radius:26px;padding:30px;box-shadow:0 25px 60px #10243e25;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+.hero-card .big{font-size:50px;font-weight:900;letter-spacing:3px;color:#dbeafe}
+.hero-card p{color:#dbeafe;margin:5px 0}.mini-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:25px}
+.mini{border:1px solid #ffffff30;background:#ffffff0c;border-radius:14px;padding:13px;font-size:13px}
+section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+.section-head h2{font-size:32px;color:var(--navy);margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 25px #0f172a06}
+.icon{width:46px;height:46px;border-radius:14px;background:#eff6ff;color:var(--blue);display:grid;place-items:center;font-size:22px;margin-bottom:15px}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
+.soft{background:#edf4fc}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{background:#fff;border-radius:16px;padding:20px;border:1px solid var(--line)}
+.num{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:white;font-weight:bold;margin-bottom:12px}
+.specialties{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.pill{padding:10px 16px;background:#fff;border:1px solid var(--line);border-radius:99px;color:#475569;font-size:14px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about-panel{background:var(--navy);color:#fff;border-radius:22px;padding:30px}.about-panel p{color:#dbeafe}
+.form-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px;align-items:start}
+.contact-panel{background:var(--navy);color:#fff;border-radius:20px;padding:28px}.contact-panel p{color:#dbeafe}
+form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:#334155}
+input,select,textarea{width:100%;border:1px solid #cbd5e1;border-radius:10px;padding:12px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}.full{grid-column:1/-1}.consent{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:var(--muted);margin:15px 0}.consent input{width:auto;margin-top:6px}
+.note{font-size:12px;color:var(--muted);margin-top:10px}
+.faq{max-width:800px;margin:auto}.faq details{background:white;border:1px solid var(--line);border-radius:13px;padding:16px 19px;margin-bottom:10px}.faq summary{font-weight:700;cursor:pointer;color:var(--navy)}.faq p{color:var(--muted);margin-bottom:0}
+footer{background:#0b1b30;color:#dbeafe;padding:40px 0 22px}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot small{color:#94a3b8}
+.toast{display:none;margin-top:14px;padding:12px;border-radius:10px;background:#ecfdf5;color:#166534;font-size:14px}
+[dir="ltr"] body{text-align:left}[dir="ltr"] .consent{flex-direction:row}
+@media(max-width:850px){nav{display:none;position:absolute;top:76px;right:0;left:0;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:inline-block}.hero-grid,.about-grid,.form-wrap{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.cards,.steps,.fields{grid-template-columns:1fr}.hero{padding:55px 0}.hero-card{min-height:240px}section{padding:55px 0}.section-head h2{font-size:27px}.actions .btn{display:none}.brand{font-size:21px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav" id="nav">
+  <a class="brand" href="#home"><span class="mark">N</span><span>NEXORA</span></a>
+  <nav>
+   <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+   <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
+   <a href="#about" data-ar="من نحن" data-en="About">من نحن</a>
+   <a href="#specialties" data-ar="التخصصات" data-en="Fields">التخصصات</a>
+   <a href="#faq" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a>
+  </nav>
+  <div class="actions">
+   <button class="lang" id="langBtn" type="button">English</button>
+   <a class="btn" href="#request" data-ar="اطلب خدمة" data-en="Request a service">اطلب خدمة</a>
+   <button class="menu" id="menuBtn" type="button" aria-label="القائمة">☰</button>
+  </div>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <span class="eyebrow" data-ar="دعم بحثي وأكاديمي بمعايير موثوقة" data-en="Trusted academic and research support">دعم بحثي وأكاديمي بمعايير موثوقة</span>
+   <h1 data-ar="رحلتك البحثية،<br><span>بخطوات أوضح.</span>" data-en="Your research journey,<br><span>made clearer.</span>">رحلتك البحثية،<br><span>بخطوات أوضح.</span></h1>
+   <p class="lead" data-ar="نساعد الباحثين والطلاب على تطوير مهاراتهم البحثية من خلال الاستشارات، والتحليل الإحصائي، والتحرير الأكاديمي، والتدريب المتخصص." data-en="We help researchers and students strengthen their research through consulting, statistical analysis, academic editing, and specialist training.">نساعد الباحثين والطلاب على تطوير مهاراتهم البحثية من خلال الاستشارات، والتحليل الإحصائي، والتحرير الأكاديمي، والتدريب المتخصص.</p>
+   <div class="hero-cta"><a class="btn" href="#request" data-ar="ابدأ طلبك" data-en="Start your request">ابدأ طلبك</a><a class="btn outline" href="#services" data-ar="استكشف الخدمات" data-en="Explore services">استكشف الخدمات</a></div>
+  </div>
+  <div class="hero-card">
+   <div><div class="big">NEXORA</div><p>Research Smarter. Achieve Further.</p></div>
+   <div class="mini-grid">
+    <div class="mini">⌕ <span data-ar="بحث ومصادر موثوقة" data-en="Research & reliable sources">بحث ومصادر موثوقة</span></div>
+    <div class="mini">▥ <span data-ar="تحليل بيانات" data-en="Data analysis">تحليل بيانات</span></div>
+    <div class="mini">✎ <span data-ar="تحرير أكاديمي" data-en="Academic editing">تحرير أكاديمي</span></div>
+    <div class="mini">✓ <span data-ar="مراجعة جودة" data-en="Quality review">مراجعة جودة</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="services">
+ <div class="container">
+  <div class="section-head"><h2 data-ar="خدماتنا" data-en="Our services">خدماتنا</h2><p data-ar="دعم متخصص يساعدك على إنجاز عملك البحثي بنفسك وبمنهجية واضحة." data-en="Specialist support to help you develop your own research with a clear methodology.">دعم متخصص يساعدك على إنجاز عملك البحثي بنفسك وبمنهجية واضحة.</p></div>
+  <div class="cards">
+   <article class="card"><div class="icon">⌕</div><h3 data-ar="الاستشارات البحثية" data-en="Research consulting">الاستشارات البحثية</h3><p data-ar="تحديد المشكلة والأسئلة والأهداف، ومناقشة الخطة البحثية واختيار المنهج المناسب." data-en="Clarify research problems, questions, objectives, proposals, and suitable methods.">تحديد المشكلة والأسئلة والأهداف، ومناقشة الخطة البحثية واختيار المنهج المناسب.</p></article>
+   <article class="card"><div class="icon">▤</div><h3 data-ar="الدراسات السابقة" data-en="Literature review support">الدراسات السابقة</h3><p data-ar="البحث عن الأدبيات العلمية، وتنظيم الدراسات ومقارنتها وتلخيصها مع توثيق مصادرها." data-en="Find, organize, compare, and summarize scholarly literature with source verification.">البحث عن الأدبيات العلمية، وتنظيم الدراسات ومقارنتها وتلخيصها مع توثيق مصادرها.</p></article>
+   <article class="card"><div class="icon">▥</div><h3 data-ar="التحليل الإحصائي" data-en="Statistical analysis">التحليل الإحصائي</h3><p data-ar="تنظيف البيانات الحقيقية وتحليلها وعرض النتائج في جداول ورسوم واضحة." data-en="Clean and analyze real datasets and present findings in clear tables and charts.">تنظيف البيانات الحقيقية وتحليلها وعرض النتائج في جداول ورسوم واضحة.</p></article>
+   <article class="card"><div class="icon">✎</div><h3 data-ar="التحرير الأكاديمي" data-en="Academic editing">التحرير الأكاديمي</h3><p data-ar="التدقيق اللغوي وتحسين الوضوح والاتساق وتنسيق المستندات وفق دليل الجامعة." data-en="Proofreading, clarity and consistency review, and formatting to institutional guidelines.">التدقيق اللغوي وتحسين الوضوح والاتساق وتنسيق المستندات وفق دليل الجامعة.</p></article>
+   <article class="card"><div class="icon">⌘</div><h3 data-ar="التوثيق والمراجع" data-en="Referencing">التوثيق والمراجع</h3><p data-ar="تنظيم المراجع والتحقق من بياناتها وتطبيق أنماط التوثيق المطلوبة." data-en="Organize references, verify bibliographic details, and apply required citation styles.">تنظيم المراجع والتحقق من بياناتها وتطبيق أنماط التوثيق المطلوبة.</p></article>
+   <article class="card"><div class="icon">▱</div><h3 data-ar="التدريب الأكاديمي" data-en="Academic training">التدريب الأكاديمي</h3><p data-ar="ورش عمل وتدريب على مهارات البحث وأدوات التحليل والعروض الأكاديمية." data-en="Workshops on research skills, analytical tools, and academic presentations.">ورش عمل وتدريب على مهارات البحث وأدوات التحليل والعروض الأكاديمية.</p></article>
+  </div>
+ </div>
+</section>
+<section class="soft" id="about">
+ <div class="container about-grid">
+  <div><div class="section-head" style="text-align:start;margin:0"><h2 data-ar="دعم علمي، ومسؤولية أكاديمية" data-en="Research support with academic integrity">دعم علمي، ومسؤولية أكاديمية</h2><p data-ar="نجمع بين الخبرة البشرية والأدوات الرقمية لمساعدة الباحث على اتخاذ قرارات أفضل، وفهم منهجيته، وتقديم عمل أصيل يعكس جهده." data-en="We combine human expertise and digital tools to help researchers make informed decisions, understand their methods, and present original work reflecting their contribution.">نجمع بين الخبرة البشرية والأدوات الرقمية لمساعدة الباحث على اتخاذ قرارات أفضل، وفهم منهجيته، وتقديم عمل أصيل يعكس جهده.</p></div></div>
+  <div class="about-panel"><h3 data-ar="النزاهة العلمية أولويتنا" data-en="Academic integrity comes first">النزاهة العلمية أولويتنا</h3><p data-ar="لا ننشئ بيانات أو نتائج وهمية، ولا نعد بقبول النشر أو الدرجات. خدماتنا إرشادية ومساندة، ويظل الباحث مسؤولاً عن عمله وقراراته العلمية." data-en="We do not fabricate data or findings, or guarantee publication or grades. Our services are supportive; researchers remain responsible for their work and scholarly decisions.">لا ننشئ بيانات أو نتائج وهمية، ولا نعد بقبول النشر أو الدرجات. خدماتنا إرشادية ومساندة، ويظل الباحث مسؤولاً عن عمله وقراراته العلمية.</p></div>
+ </div>
+</section>
+<section id="specialties">
+ <div class="container"><div class="section-head"><h2 data-ar="مجالات معرفية متعددة" data-en="Across academic disciplines">مجالات معرفية متعددة</h2><p data-ar="نضيف التخصصات تدريجياً وفق توافر الخبراء المؤهلين ومراجعي الجودة." data-en="We expand into disciplines gradually, based on qualified specialists and quality reviewers.">نضيف التخصصات تدريجياً وفق توافر الخبراء المؤهلين ومراجعي الجودة.</p></div>
+ <div class="specialties"><span class="pill" data-ar="التربية" data-en="Education">التربية</span><span class="pill" data-ar="العلوم الإنسانية" data-en="Humanities">العلوم الإنسانية</span><span class="pill" data-ar="العلوم الاجتماعية" data-en="Social sciences">العلوم الاجتماعية</span><span class="pill" data-ar="الإدارة والاقتصاد" data-en="Business & economics">الإدارة والاقتصاد</span><span class="pill" data-ar="القانون" data-en="Law">القانون</span><span class="pill" data-ar="الصحة" data-en="Health sciences">الصحة</span><span class="pill" data-ar="الهندسة والتقنية" data-en="Engineering & technology">الهندسة والتقنية</span><span class="pill" data-ar="الحاسب والذكاء الاصطناعي" data-en="Computing & AI">الحاسب والذكاء الاصطناعي</span><span class="pill" data-ar="اللغات" data-en="Languages">اللغات</span><span class="pill" data-ar="العلوم الرياضية" data-en="Mathematical sciences">العلوم الرياضية</span></div>
+ </div>
+</section>
+<section class="soft" id="process">
+ <div class="container"><div class="section-head"><h2 data-ar="كيف نعمل؟" data-en="How it works">كيف نعمل؟</h2><p data-ar="خطوات واضحة من الطلب الأول حتى استلام الخدمة." data-en="A clear process from your first request to delivery.">خطوات واضحة من الطلب الأول حتى استلام الخدمة.</p></div>
+ <div class="steps">
+  <div class="step"><div class="num">1</div><b data-ar="أرسل طلبك" data-en="Send your request">أرسل طلبك</b><p data-ar="اشرح احتياجك وأرفق الملفات الضرورية فقط." data-en="Describe your needs and attach only necessary files.">اشرح احتياجك وأرفق الملفات الضرورية فقط.</p></div>
+  <div class="step"><div class="num">2</div><b data-ar="نراجع التفاصيل" data-en="We review the scope">نراجع التفاصيل</b><p data-ar="نحدد نطاق الخدمة والمدة والتكلفة المقترحة." data-en="We clarify scope, timeline, and proposed fees.">نحدد نطاق الخدمة والمدة والتكلفة المقترحة.</p></div>
+  <div class="step"><div class="num">3</div><b data-ar="تنفيذ ومراجعة" data-en="Work and review">تنفيذ ومراجعة</b><p data-ar="ينفذ المختص الخدمة وتتم مراجعة الجودة." data-en="A specialist completes the service and quality is reviewed.">ينفذ المختص الخدمة وتتم مراجعة الجودة.</p></div>
+  <div class="step"><div class="num">4</div><b data-ar="التسليم والمتابعة" data-en="Delivery and follow-up">التسليم والمتابعة</b><p data-ar="تستلم المخرجات وتشارك ملاحظاتك وفق الاتفاق." data-en="Receive the deliverables and share feedback as agreed.">تستلم المخرجات وتشارك ملاحظاتك وفق الاتفاق.</p></div>
+ </div></div>
+</section>
+<section id="request">
+ <div class="container">
+  <div class="section-head"><h2 data-ar="اطلب خدمة" data-en="Request a service">اطلب خدمة</h2><p data-ar="أرسل تفاصيل أولية وسنتواصل معك لمناقشة نطاق الخدمة." data-en="Send an initial brief and we will contact you to discuss the scope.">أرسل تفاصيل أولية وسنتواصل معك لمناقشة نطاق الخدمة.</p></div>
+  <div class="form-wrap">
+   <aside class="contact-panel"><h3 data-ar="ابدأ من هنا" data-en="Start here">ابدأ من هنا</h3><p data-ar="يساعدنا وصفك الواضح على فهم احتياجك وتوجيه الطلب إلى المختص المناسب." data-en="A clear description helps us understand your needs and route your request to the right specialist.">يساعدنا وصفك الواضح على فهم احتياجك وتوجيه الطلب إلى المختص المناسب.</p><p data-ar="املأ النموذج وسيتواصل معك فريق NEXORA بعد مراجعة الطلب." data-en="Fill in the form and the NEXORA team will contact you after reviewing your request.">املأ النموذج وسيتواصل معك فريق NEXORA بعد مراجعة الطلب.</p><p data-ar="نطاق الخدمة والمدة والتكلفة يتم تأكيدها قبل بدء العمل." data-en="Scope, timeline, and fees are confirmed before work begins.">نطاق الخدمة والمدة والتكلفة يتم تأكيدها قبل بدء العمل.</p></aside>
+   <form id="requestForm">
+    <div class="fields">
+     <div><label for="name" data-ar="الاسم" data-en="Name">الاسم</label><input id="name" name="name" required maxlength="100" autocomplete="name"></div>
+     <div><label for="email" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+     <div><label for="country" data-ar="الدولة" data-en="Country">الدولة</label><select id="country" name="country" required><option value="">اختر الدولة</option><option>مصر</option><option>السعودية</option><option>الإمارات</option><option>الكويت</option><option>قطر</option><option>البحرين</option><option>عمان</option><option>الأردن</option><option>فلسطين</option><option>لبنان</option><option>العراق</option><option>سوريا</option><option>اليمن</option><option>المغرب</option><option>الجزائر</option><option>تونس</option><option>ليبيا</option><option>السودان</option><option>موريتانيا</option><option>دولة أخرى</option></select></div>
+     <div><label for="stage" data-ar="المرحلة الأكاديمية" data-en="Academic level">المرحلة الأكاديمية</label><select id="stage" name="stage" required><option value="">اختر المرحلة</option><option>جامعي</option><option>دبلوم عالٍ</option><option>ماجستير</option><option>دكتوراه</option><option>باحث / عضو هيئة تدريس</option><option>مؤسسة</option></select></div>
+     <div><label for="field" data-ar="التخصص" data-en="Discipline">التخصص</label><input id="field" name="field" required maxlength="120"></div>
+     <div><label for="service" data-ar="نوع الخدمة" data-en="Service type">نوع الخدمة</label><select id="service" name="service" required><option value="">اختر الخدمة</option><option>استشارة بحثية</option><option>دراسات سابقة ومراجعة أدبيات</option><option>منهجية وأدوات بحث</option><option>تحليل إحصائي لبيانات حقيقية</option><option>تحرير وتدقيق أكاديمي</option><option>توثيق ومراجع</option><option>تدريب أكاديمي</option><option>خدمة أخرى</option></select></div>
+     <div class="full"><label for="details" data-ar="وصف الاحتياج" data-en="Describe your needs">وصف الاحتياج</label><textarea id="details" name="details" required maxlength="3000" placeholder="اكتب وصفاً مختصراً للخدمة المطلوبة..."></textarea></div>
+     <div><label for="deadline" data-ar="الموعد المستهدف (اختياري)" data-en="Target date (optional)">الموعد المستهدف (اختياري)</label><input id="deadline" name="deadline" type="date"></div>
+     <div><label for="contact" data-ar="وسيلة تواصل مناسبة (اختياري)" data-en="Preferred contact (optional)">وسيلة تواصل مناسبة (اختياري)</label><input id="contact" name="contact" maxlength="100"></div>
+    </div>
+    <label class="consent"><input type="checkbox" required><span data-ar="أوافق على استخدام بياناتي للتواصل بشأن هذا الطلب، وفق سياسة الخصوصية." data-en="I agree to the use of my details to respond to this request, in accordance with the privacy policy.">أوافق على استخدام بياناتي للتواصل بشأن هذا الطلب، وفق سياسة الخصوصية.</span></label>
+    <button class="btn" type="submit" data-ar="إرسال الطلب" data-en="Send request">إرسال الطلب</button>
+    <p class="note" data-ar="يتم حفظ طلبك وإرساله إلى فريق NEXORA، وسنتواصل معك لمناقشة نطاق الخدمة." data-en="Your request is saved and sent to the NEXORA team, and we will contact you to discuss the scope.">يتم حفظ طلبك وإرساله إلى فريق NEXORA، وسنتواصل معك لمناقشة نطاق الخدمة.</p>
+    <div class="toast" id="toast" role="status"></div>
+   </form>
+  </div>
+ </div>
+</section>
+<section id="faq">
+ <div class="container"><div class="section-head"><h2 data-ar="الأسئلة الشائعة" data-en="Frequently asked questions">الأسئلة الشائعة</h2></div>
+ <div class="faq">
+  <details><summary data-ar="هل تكتب NEXORA الرسائل العلمية نيابة عن الباحث؟" data-en="Does NEXORA write theses on behalf of researchers?">هل تكتب NEXORA الرسائل العلمية نيابة عن الباحث؟</summary><p data-ar="لا. نقدم دعماً إرشادياً ومنهجياً وتحليلياً وتحريرياً، مع بقاء المساهمة العلمية والمسؤولية عن العمل للباحث." data-en="No. We provide guidance, methodological, analytical, and editing support while the researcher retains authorship and responsibility.">لا. نقدم دعماً إرشادياً ومنهجياً وتحليلياً وتحريرياً، مع بقاء المساهمة العلمية والمسؤولية عن العمل للباحث.</p></details>
+  <details><summary data-ar="هل تضمنون قبول البحث في مجلة علمية؟" data-en="Do you guarantee journal acceptance?">هل تضمنون قبول البحث في مجلة علمية؟</summary><p data-ar="لا يمكن ضمان قرارات المجلات أو الجامعات. يمكننا مراجعة متطلبات النشر وتجهيز البحث وفقها." data-en="Journal and university decisions cannot be guaranteed. We can review requirements and help prepare submissions accordingly.">لا يمكن ضمان قرارات المجلات أو الجامعات. يمكننا مراجعة متطلبات النشر وتجهيز البحث وفقها.</p></details>
+  <details><summary data-ar="هل تستقبلون طلبات من خارج مصر؟" data-en="Do you accept requests from outside Egypt?">هل تستقبلون طلبات من خارج مصر؟</summary><p data-ar="نعم، يستهدف المشروع الباحثين في الدول العربية، مع تأكيد توافر الخدمة وآلية التعاقد والدفع لكل دولة." data-en="Yes, the project targets researchers across Arab countries, subject to service, contracting, and payment availability in each country.">نعم، يستهدف المشروع الباحثين في الدول العربية، مع تأكيد توافر الخدمة وآلية التعاقد والدفع لكل دولة.</p></details>
+ </div></div>
+</section>
+</main>
+<footer><div class="container foot"><div><div class="brand" style="color:#fff"><span class="mark">N</span>NEXORA</div><p data-ar="دعم بحثي وأكاديمي بمسؤولية ونزاهة." data-en="Research and academic support with responsibility and integrity.">دعم بحثي وأكاديمي بمسؤولية ونزاهة.</p></div><div><b>Research Smarter. Achieve Further.</b><p><small>© <span id="year"></span> NEXORA. <span data-ar="جميع الحقوق محفوظة." data-en="All rights reserved.">جميع الحقوق محفوظة.</span></small></p></div></div></footer>
+<script>
+const nav=document.getElementById('nav'), menuBtn=document.getElementById('menuBtn');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+let lang='ar';
+document.getElementById('langBtn').addEventListener('click',()=>{
+ lang=lang==='ar'?'en':'ar';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ document.getElementById('langBtn').textContent=lang==='ar'?'English':'العربية';
+ document.querySelectorAll('[data-ar][data-en]').forEach(el=>el.innerHTML=el.dataset[lang]);
+ document.querySelectorAll('select option').forEach(o=>{if(o.dataset.ar)o.textContent=o.dataset[lang]});
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+const SUPABASE_URL='https://oklapeajbubfvptukmyr.supabase.co';
+const SUPABASE_ANON_KEY='sb_publishable_7R7CTIluUjPNLib1n65GtA_pzS0X4Z2';
+document.getElementById('requestForm').addEventListener('submit',async e=>{
+ e.preventDefault();const f=e.currentTarget;
+ const toast=document.getElementById('toast');
+ const show=(bg,color,msg)=>{toast.style.display='block';toast.style.background=bg;toast.style.color=color;toast.textContent=msg;toast.scrollIntoView({behavior:'smooth',block:'center'});};
+ if(!f.reportValidity()){show('#fef2f2','#991b1b',lang==='ar'?'فيه خانات مطلوبة لسه فاضية فوق، كمّلها الأول.':'Some required fields above are still empty.');return;}
+ const btn=f.querySelector('button[type=submit]');btn.disabled=true;
+ show('#eff6ff','#1e40af',lang==='ar'?'جارٍ إرسال طلبك...':'Sending your request...');
+ const d=Object.fromEntries(new FormData(f).entries());
+ const payload={customer_name:d.name,email:d.email,country:d.country,academic_level:d.stage,specialty:d.field,service_type:d.service,description:d.details,contact_method:d.contact||null};
+ if(d.deadline)payload.target_date=d.deadline;
+ // الزائر يقدر يرسل الطلب بس ما يقدرش يقراه (RLS)، فبنولّد رقم الطلب هنا
+ // ونطلب return=minimal بدل قراءة الصف بعد الإدخال.
+ const makeCode=()=>{const dt=new Date();const ymd=String(dt.getUTCFullYear()).slice(2)+String(dt.getUTCMonth()+1).padStart(2,'0')+String(dt.getUTCDate()).padStart(2,'0');const rnd=Array.from(crypto.getRandomValues(new Uint8Array(3)),b=>b.toString(16).padStart(2,'0')).join('').toUpperCase();return 'NX-'+ymd+'-'+rnd;};
+ try{
+  let code='',res=null;
+  for(let attempt=0;attempt<2;attempt++){
+   code=makeCode();
+   res=await fetch(SUPABASE_URL+'/rest/v1/service_requests',{method:'POST',headers:{'apikey':SUPABASE_ANON_KEY,'Authorization':'Bearer '+SUPABASE_ANON_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify({...payload,request_code:code})});
+   if(res.status!==409)break;
+  }
+  if(!res.ok){const t=await res.text();throw new Error('HTTP '+res.status+' '+t.slice(0,200));}
+  show('#ecfdf5','#166534',lang==='ar'?('تم استلام طلبك بنجاح. رقم الطلب: '+code):('Request received. Your request number: '+code));
+  f.reset();
+ }catch(err){
+  show('#fef2f2','#991b1b',lang==='ar'?'تعذّر إرسال الطلب، حاول مرة أخرى.':'Could not send your request, please try again.');
+ }
+ btn.disabled=false;
+});
+</script>
+</body></html>
